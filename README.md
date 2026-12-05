@@ -1,6 +1,6 @@
 # UntitledGame
 
-An asymmetrical multiplayer game — cops vs robbers, where each side plays differently.
+An asymmetrical multiplayer game, cops vs robbers, where each side plays differently.
 
 ## The idea
 
