@@ -11,7 +11,3 @@ Two teams, two ways to play. Cops and robbers don't just wear different colors, 
 - Cops vs robbers matches with different objectives per side
 - Unique roles and abilities for each team
 - Maps built around chases, heists, and escapes
-
-## Status
-
-In planning. Building it out step by step.
